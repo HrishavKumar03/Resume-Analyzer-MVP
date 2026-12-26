@@ -1,9 +1,17 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  serverExternalPackages: [
+    "node:sqlite",
+    "@supabase/supabase-js",
+    "pdfjs-dist",
+    "tesseract.js",
+    "mammoth",
+    "jszip",
+    "pdf-lib",
+    "@napi-rs/canvas",
+    "docx",
+  ],
   turbopack: {
     rules: {
       "*.css": {
